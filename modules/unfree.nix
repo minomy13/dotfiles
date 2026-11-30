@@ -10,5 +10,6 @@
       "nvidia-settings"
       "steam"
       "steam-unwrapped"
+      "davinci-resolve"
     ];
 }

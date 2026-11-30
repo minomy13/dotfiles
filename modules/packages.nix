@@ -10,5 +10,7 @@
     kubernetes-helm
     helmfile
     kubecolor
+
+    davinci-resolve
   ];
 }
