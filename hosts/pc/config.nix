@@ -3,6 +3,7 @@
   imports = [
     ./hardware-configuration.nix
     ./openlinkhub
+    ./audio.nix
   ];
 
   environment.systemPackages = with pkgs; [
