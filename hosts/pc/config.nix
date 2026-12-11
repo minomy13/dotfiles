@@ -37,6 +37,7 @@
   };
 
   gaming.steam.enable = true;
+  gaming.minecraft.enable = true;
   secureboot.enable = true;
   gui.hypridle.enable = true;
 
