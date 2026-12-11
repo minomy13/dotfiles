@@ -12,6 +12,7 @@
       vim = "nvim";
       open = "xdg-open";
       kubectl = "kubecolor";
+      dpms-off = "sleep 1 && hyprctl eval 'hl.dispatch(hl.dsp.dpms({action = \"disable\"}))'";
     };
 
     profileExtra = ''
