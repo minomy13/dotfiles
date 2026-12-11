@@ -11,7 +11,6 @@
     shellAliases = {
       vim = "nvim";
       open = "xdg-open";
-      kubectl = "kubecolor";
       dpms-off = "sleep 1 && hyprctl eval 'hl.dispatch(hl.dsp.dpms({action = \"disable\"}))'";
     };
 
@@ -19,10 +18,6 @@
       if uwsm check may-start; then
         exec uwsm start hyprland.desktop
       fi
-    '';
-
-    initContent = ''
-      compdef kubecolor=kubectl
     '';
 
     history.size = 10000;
