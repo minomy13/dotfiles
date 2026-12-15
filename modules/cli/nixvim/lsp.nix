@@ -17,6 +17,7 @@
         zls.enable = true;
         lua_ls.enable = true;
         gopls.enable = true;
+        jdtls.enable = true;
 
         hls = {
           enable = true;
