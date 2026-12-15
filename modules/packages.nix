@@ -7,4 +7,6 @@
     blender
     adwaita-icon-theme
   ];
+
+  hm.programs.btop.enable = true;
 }
