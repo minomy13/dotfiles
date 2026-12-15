@@ -111,8 +111,8 @@ hl.config({
 		border_size = 2,
 
 		col = {
-			active_border = "rgba(afafafaf)",
-			inactive_border = "rgba(595959aa)",
+			active_border = "#b4befe",
+			inactive_border = "#1e1e2e",
 		},
 
 		-- Set to true to enable resizing windows by clicking and dragging on borders and gaps
@@ -125,8 +125,8 @@ hl.config({
 	},
 
 	decoration = {
-		rounding = 6,
-		rounding_power = 2,
+		rounding = 16,
+		rounding_power = 4,
 
 		active_opacity = 1.0,
 		inactive_opacity = 1.0,
