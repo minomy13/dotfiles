@@ -3,16 +3,9 @@
   hm.programs.hyprlock = {
     enable = true;
     settings = {
-      background.path = "~/wallpapers/japan/landscape_with_samurai.jpg";
       input-field = {
-        size = "450, 80";
-        dots_size = 0.08;
-        font_color = "rgba(255, 255, 255, 1)";
-        outer_color = "rgba(0, 0, 0, 0)";
-        inner_color = "rgba(255, 255, 255, 0.3)";
         valign = "bottom";
         position = "0, 180";
-        placeholder_text = "password";
       };
       label = [
         {

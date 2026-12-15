@@ -1,11 +1,11 @@
-{ ... }:
+{ lib, ... }:
 {
   hm.programs.alacritty = {
     enable = true;
     settings = {
       font = {
         normal = {
-          family = "JetBrainsMonoNF";
+          family = lib.mkForce "JetBrainsMonoNF";
           style = "Regular";
         };
       };
@@ -15,7 +15,7 @@
           y = 5;
         };
         dynamic_padding = true;
-        opacity = 0.8;
+        opacity = lib.mkForce 0.9;
       };
     };
   };

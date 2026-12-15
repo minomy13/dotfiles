@@ -2,7 +2,6 @@
 {
   imports = [
     ./hyprland
-    ./rofi
     ./librewolf
 
     ./alacritty.nix
@@ -10,5 +9,7 @@
     ./cursor.nix
     ./1password.nix
     ./dunst.nix
+    ./stylix.nix
+    ./rofi.nix
   ];
 }
