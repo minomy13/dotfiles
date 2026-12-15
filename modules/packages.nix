@@ -5,7 +5,6 @@
     obsidian
     wl-clipboard
     blender
-    davinci-resolve
     adwaita-icon-theme
   ];
 }
