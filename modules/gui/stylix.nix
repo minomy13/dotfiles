@@ -24,4 +24,11 @@
     dracula.enable = lib.mkForce false;
     catppuccin.enable = true;
   };
+
+  hm.programs.waybar.style = lib.mkAfter ''
+    .modules-left #workspaces button.focused,
+    .modules-left #workspaces button.active {
+      border-bottom: 3px solid transparent;
+    }
+  '';
 }
