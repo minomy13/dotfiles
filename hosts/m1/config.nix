@@ -17,7 +17,10 @@
   };
 
   hardware.apple.touchBar.enable = true;
-  hardware.asahi.peripheralFirmwareDirectory = inputs.m1-firmware;
+  hardware.asahi = {
+    enable = true;
+    extractPeripheralFirmware = true;
+  };
 
   gui.hypridle = {
     enable = true;

@@ -275,19 +275,6 @@
         "type": "github"
       }
     },
-    "m1-firmware": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1794077270,
-        "narHash": "sha256-pQpattmS9VmO3ZIQUFn66az8GSmB4IvYhTTCFn6SUmo=",
-        "path": "/etc/nixos/asahi",
-        "type": "path"
-      },
-      "original": {
-        "path": "/etc/nixos/asahi",
-        "type": "path"
-      }
-    },
     "nixpkgs": {
       "locked": {
         "lastModified": 1798133650,
@@ -392,7 +379,6 @@
         "apple-silicon-support": "apple-silicon-support",
         "home-manager": "home-manager",
         "lanzaboote": "lanzaboote",
-        "m1-firmware": "m1-firmware",
         "nixpkgs": "nixpkgs",
         "nixvim": "nixvim",
         "stylix": "stylix"

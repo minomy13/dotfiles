@@ -25,11 +25,6 @@
       url = "github:nix-community/stylix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-
-    m1-firmware = {
-      url = "/etc/nixos/asahi";
-      flake = false;
-    };
   };
 
   outputs =
