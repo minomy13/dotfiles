@@ -17,6 +17,7 @@
 
       modules-right = [
         "pulseaudio"
+        "network"
         "cpu"
         "memory"
         "custom/cpu-temp"
@@ -41,6 +42,17 @@
         format-muted = "\nXX";
         justify = "center";
         on-click = "pavucontrol";
+      };
+
+      network = {
+        interface = "wld0";
+        format-wifi = "\n{signalStrength}";
+        format-ethernet = "";
+        format-disconnected = "";
+        tooltip-format-wifi = "{essid} ({signalStrength}%)  ";
+        tooltip-format-ethernet = "{ifname}  ";
+        tooltip-format-disconnected = "Disconnected";
+        justify = "center";
       };
 
       cpu = {
