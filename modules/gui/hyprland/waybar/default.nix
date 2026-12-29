@@ -48,7 +48,7 @@
         interface = "wld0";
         format-wifi = "\n{signalStrength}";
         format-ethernet = "";
-        format-disconnected = "";
+        format-disconnected = "\nXX";
         tooltip-format-wifi = "{essid} ({signalStrength}%)  ";
         tooltip-format-ethernet = "{ifname}  ";
         tooltip-format-disconnected = "Disconnected";
